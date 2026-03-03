@@ -1,6 +1,6 @@
 ### WebExtensions API Fake
 
-When testing [WebExtensions](https://developer.mozilla.org/Add-ons/WebExtensions) you might want a working fake implementation of the API in-memory available without spawning a complete browser.
+When testing [WebExtensions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions) you might want a working fake implementation of the API in-memory available without spawning a complete browser.
 
 This package depends on [sinon](https://github.com/sinonjs/sinon) and [webextensions-api-mock](https://github.com/stoically/webextensions-api-mock) to have the whole `browser` WebExtension API available as `sinon stubs`. You can pass in your own stubbed version of the `browser`.
 
@@ -28,7 +28,7 @@ const browser = browserFake();
 
 Currently supported API fake implementations based on Firefox57+:
 
-- [alarms](https://developer.mozilla.org/Add-ons/WebExtensions/API/alarms)
+- [alarms](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/alarms)
 
   - **create**
   - **get**
@@ -36,7 +36,7 @@ Currently supported API fake implementations based on Firefox57+:
   - **clear**
   - **clearAll**
 
-- [contextualIdentities](https://developer.mozilla.org/Add-ons/WebExtensions/API/contextualIdentities)
+- [contextualIdentities](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/contextualIdentities)
 
   - **create**
     - triggers: onCreated
@@ -47,7 +47,7 @@ Currently supported API fake implementations based on Firefox57+:
   - **update**
     - triggers: onUpdated
 
-- [cookies](https://developer.mozilla.org/Add-ons/WebExtensions/API/cookies)
+- [cookies](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/cookies)
 
   - **get**
   - **getAll**
@@ -66,7 +66,7 @@ Currently supported API fake implementations based on Firefox57+:
   - **detectLanguage**
     - Returns a Promise that resolves to the result of `getUILanguage`
 
-- [tabs](https://developer.mozilla.org/Add-ons/WebExtensions/API/tabs)
+- [tabs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/tabs)
 
   - **create**
     - You can pass in any parameter you want to overwrite
@@ -78,7 +78,7 @@ Currently supported API fake implementations based on Firefox57+:
   - **remove**
     - triggers: onRemoved
 
-- [storage](https://developer.mozilla.org/Add-ons/WebExtensions/API/storage)
+- [storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage)
   - **local**
     - **get**
     - **remove**
